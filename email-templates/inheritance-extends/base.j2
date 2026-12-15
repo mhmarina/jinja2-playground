@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>
+        {% block title %}
+        My Website
+        {% endblock %}
+    </title>
+    {% block styles %}
+    <link rel="stylesheet" href="/static/style.css">
+    {% endblock %}
+</head>
+<body>
+    <header>
+        <h1>My Website</h1>
+    </header>
+    <nav>
+        {% block navigation %}
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        {% endblock %}
+    </nav>
+    <main>
+        {% block content %}
+        <p>Default content goes here.</p>
+        {% endblock %}
+    </main>
+    <footer>
+        {% block footer %}
+        <p>&copy; 2026 My Website</p>
+        {% endblock %}
+    </footer>
+</body>
+</html>

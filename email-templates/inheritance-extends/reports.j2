@@ -1,0 +1,21 @@
+{% extends "base.j2" %}
+{% block title %}
+{{ super() }} - Reports
+{% endblock %}
+{% block styles %}
+{{ super() }}
+<link rel="stylesheet" href="/static/reports.css">
+{% endblock %}
+{% block navigation %}
+{{ super() }}
+<a href="/reports">Reports</a>
+{% endblock %}
+{% block content %}
+{{ super() }}
+<h2>Reports Dashboard</h2>
+<p>View all available reports here.</p>
+{% endblock %}
+{% block footer %}
+{{ super() }}
+<p>Last updated: {{ last_updated }}</p>
+{% endblock %}
